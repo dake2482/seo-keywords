@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.env.*
+
+# Local caches & Python artifacts
+.cache/
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+
+# Runtime outputs
+花费.tsv
+seo-keywords-*/

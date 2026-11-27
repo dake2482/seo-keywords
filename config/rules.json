@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "default_geo": "US",
+  "default_lang": "en",
+  "geos": {
+    "US": { "location_code": 2840, "language_code": "en", "gl": "us", "hl": "en", "trends_geo": "US" },
+    "UK": { "location_code": 2826, "language_code": "en", "gl": "uk", "hl": "en", "trends_geo": "GB" },
+    "GB": { "location_code": 2826, "language_code": "en", "gl": "uk", "hl": "en", "trends_geo": "GB" },
+    "AU": { "location_code": 2036, "language_code": "en", "gl": "au", "hl": "en", "trends_geo": "AU" },
+    "CA": { "location_code": 2124, "language_code": "en", "gl": "ca", "hl": "en", "trends_geo": "CA" },
+    "DE": { "location_code": 2276, "language_code": "de", "gl": "de", "hl": "de", "trends_geo": "DE" },
+    "JP": { "location_code": 2392, "language_code": "ja", "gl": "jp", "hl": "ja", "trends_geo": "JP" }
+  },
+  "gates": {
+    "min_roots_paid": 8,
+    "min_roots_free": 5,
+    "min_serp_paid": 8,
+    "min_serp_free": 5,
+    "budget_limit_usd": 3.0,
+    "browser_request_warn": 22,
+    "browser_request_max": 30
+  },
+  "clustering": {
+    "merge_overlap_threshold": 0.4,
+    "split_overlap_threshold": 0.2,
+    "top_n": 10
+  },
+  "cache_ttl_days": 14,
+  "stop_words": [
+    "what", "is", "do", "does", "how", "the", "a", "an", "for", "to", "and",
+    "vs", "best", "free", "of", "online", "with", "without", "in", "on", "my"
+  ],
+  "synonym_groups": [
+    ["maker", "generator", "creator", "builder", "tool", "app"],
+    ["checker", "detector", "scanner", "tester", "verifier", "validator"],
+    ["calculator", "estimator", "converter", "counter"],
+    ["resizer", "compressor", "cropper", "editor", "splitter", "merger"],
+    ["payout", "earnings", "money", "revenue", "income"]
+  ],
+  "big_domains": [
+    "google.com", "youtube.com", "reddit.com", "facebook.com", "instagram.com", "x.com", "twitter.com",
+    "tiktok.com", "linkedin.com", "pinterest.com", "medium.com", "quora.com", "wikipedia.org", "github.com",
+    "apple.com", "microsoft.com", "amazon.com", "adobe.com", "canva.com", "shopify.com", "substack.com",
+    "threads.net", "twitch.tv", "discord.com", "yahoo.com", "bing.com", "forbes.com", "nytimes.com",
+    "techcrunch.com", "theverge.com", "engadget.com", "mashable.com", "cnet.com", "wired.com",
+    "producthunt.com", "stackexchange.com", "stackoverflow.com", "blog.youtube", "youtu.be",
+    "play.google.com", "apps.apple.com", "store.steampowered.com", "g2.com", "capterra.com", "trustpilot.com"
+  ],
+  "free_hosts": [
+    "vercel.app", "pages.dev", "github.io", "netlify.app", "web.app",
+    "herokuapp.com", "blogspot.com", "wordpress.com", "wixsite.com", "webflow.io", "framer.website"
+  ],
+  "two_level_tlds": [
+    "co.uk", "org.uk", "com.au", "co.in", "com.br", "co.jp", "co.nz", "com.cn",
+    "co.za", "com.sg", "com.hk", "com.tr", "com.mx", "co.kr", "com.tw"
+  ],
+  "schemas": {
+    "01-词根.tsv": ["词根", "目标人群", "要办的事", "地区语言", "来源或理由"],
+    "02-候选词.tsv": ["英文词", "来源词根", "来源渠道", "发现日期", "实时信号备注"],
+    "03-初筛.tsv": ["英文词", "并组主词", "状态", "地区", "合规风险", "保留或划掉理由"],
+    "04-查量与新旧.tsv": ["主词", "同义组词", "月搜索量", "出价_美元", "数据来源", "新旧分类", "走势", "入围第5步"],
+    "05-前20与站龄.tsv": ["主词", "搜索意图", "首屏挤压度", "专门工具页数", "一年内新站数", "近两月很新站数", "伪新站排雷备注", "SERP聚类组"],
+    "06-对标站与收费.tsv": ["域名", "注册日期", "站龄档位", "来源主词", "核心功能与引流页", "收费模式", "定价摘要", "外链或曝光信号"],
+    "07-打分与挑刺.tsv": ["主词", "中文释义", "类别", "月搜索量", "出价_美元", "流量", "竞争", "付钱", "差别", "能做", "总分", "初评档位", "挑刺与修正", "最终档位", "保守月收估算_美元"],
+    "10-立项追踪.tsv": ["项目或域名", "主词", "副词集群", "预测档位", "保守月收估算_美元", "上线日期", "第2周GSC展示", "第4周GSC点击", "第8周均排", "第12周首单与收入", "复盘结论"]
+  },
+  "valid_tiers": [
+    "值得做一步小验证",
+    "可以备选",
+    "用户现在做不了",
+    "先放下（快到期）",
+    "先放下"
+  ]
+}
